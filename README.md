@@ -177,7 +177,7 @@ and virtualenvs are skipped automatically).
 Example GitHub Actions step:
 
 ```yaml
-- run: pip install "git+https://github.com/Pankaj2848-Up/open-source-developer-toolkit.git@v0.1.0"
+- run: pip install "git+https://github.com/Pankaj2848-Up/open-source-developer-toolkit.git@v0.1.1"
 - run: odtk md check docs README.md
 - run: odtk json check config/*.json
 - run: odtk env check .env.example --no-example --allow-empty

@@ -4,7 +4,7 @@
 
 | Version | Supported |
 |---|---|
-| 0.1.x | ✅ |
+| 0.1.x (latest patch) | ✅ |
 
 ## Reporting a vulnerability
 
@@ -12,7 +12,9 @@ Please **do not** open a public issue for security problems.
 
 Report them privately through GitHub's
 [private vulnerability reporting](https://github.com/Pankaj2848-Up/open-source-developer-toolkit/security/advisories/new)
-(Security tab → "Report a vulnerability"). Include:
+(Security tab → "Report a vulnerability"). If that option is not available,
+open a public issue titled "Security contact request" **with no details** and
+the maintainer will arrange a private channel. Include:
 
 - the version (`odtk --version`) and Python version,
 - the command you ran and a minimal input that reproduces the problem
