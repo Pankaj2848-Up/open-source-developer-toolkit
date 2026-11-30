@@ -1,0 +1,6 @@
+{
+  "name": "demo-service",
+  "port": 8080,
+  "features": ["search", "export"],
+  "port": 9090
+}
