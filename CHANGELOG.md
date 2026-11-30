@@ -9,6 +9,9 @@ All notable changes to this project are documented here. The format is based on
 ### Fixed
 
 - `pytest` now works from a fresh clone without installing the package first.
+- Test suite failed on Python 3.9 because a test helper used a 3.10-only API.
+- CI: test Python 3.9 on macOS and Windows (Ubuntu runners no longer provide it),
+  add Python 3.10 on Ubuntu, and update actions off deprecated Node 20.
 
 ## [0.1.0] - 2026-11-30
 

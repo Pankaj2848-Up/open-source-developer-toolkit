@@ -10,7 +10,9 @@ def codes(report):
 
 def write(tmp_path, name, text):
     p = tmp_path / name
-    p.write_text(text, encoding="utf-8", newline="")
+    # Path.write_text(newline=...) needs Python 3.10+, so use open().
+    with open(p, "w", encoding="utf-8", newline="") as fh:
+        fh.write(text)
     return str(p)
 
 
